@@ -1,7 +1,7 @@
 # EXPERIMENT--01-ALP-FOR-8086
-Name :
-Roll no 
-Date of experiment :
+# Name :KATHI HASINI
+# Roll no :212224240074
+Date of experiment :02-11-2026
 
 
 
@@ -77,27 +77,125 @@ Running The Emulator (emu8086) Intro 8086 Microprocessor Emulator, also known as
 
 ## Programs for arithmetic  operations
 
-## Addition  of 8 bit ALP 
+## Addition  of 16 bit ALP 
+```
 
-
+mov Ax, 5782H
+mov Bx, 23ABH
+add Ax,Bx
+mov [3001H],Ax
+hlt
+```
 
 ## Output  
+
+<img width="1640" height="827" alt="630443205-79bdc80a-48e2-450f-958d-13c1966872b6" src="https://github.com/user-attachments/assets/fa199efc-85c1-48b0-b6a6-d9ea94d5bc96" />
+
  
-## Subtraction   of 8 bit numbers  ALP 
- 
+## Subtraction   of 16 bit numbers  ALP 
+```
+
+
+mov Ax, 5782H
+mov Bx, 23ABH
+sub Ax,Bx
+mov [3003H],Ax
+hlt
+
+``` 
 ## Output  
-## Multiplication alp 
+<img width="1643" height="837" alt="630443761-4e48b92b-b9d6-4a83-9f45-84f439ffc550" src="https://github.com/user-attachments/assets/f1280480-cd4b-42f7-9ca6-fa9625d8cf0b" />
+
+
+## Multiplication of 16 bit numbers alp 
+```
+
+mov Ax, 5782H
+mov Bx, 23ABH
+mul Bx
+mov [3005H],Ax 
+mov [3007H], Dx
+hlt
+```
+
+
  ## Output  
+<img width="1635" height="821" alt="630444206-d4136850-9102-4558-b8ee-28f2e03c9dbd" src="https://github.com/user-attachments/assets/afb4400c-ab53-41ba-8395-51835276dfe6" />
 
 
-## Division alp 
+## Division of 16 bit numbers alp 
+```
+mov Ax,5782H
+mov Bx,23ABH
+div Bx
+mov [3009H],Ax
+mov [300BH],Dx
+hlt
+```
 
 ## Output  
 
+<img width="1640" height="808" alt="630444648-4e59e057-ea95-4c4a-b867-eb93809546f7" src="https://github.com/user-attachments/assets/22419d93-2d1f-48fb-bebd-4423c4bba2e6" />
+
+## AND of 16 bit numbers ALP
+```
+
+mov Ax,5782H
+mov Bx,23ABH
+and Ax,Bx
+mov [4001H],Ax
+hlt
+
+```
+## OUTPUT 
+
+<img width="1216" height="626" alt="630445564-7cb3a4cf-5c04-4794-9b39-e742f7fd894d" src="https://github.com/user-attachments/assets/8d9b1335-9af1-4f63-b172-1a74b59a258f" />
+## OR of 16 bit numbers ALP
+ ```
+
+
+mov Ax,5782H
+mov Bx,23ABH
+or Ax,Bx
+mov [4003H],Ax
+hlt
+```
+  
+## OUTPUT 
+<img width="1427" height="703" alt="630446202-04e9b7ce-65d2-462e-b6a4-baf0c262adba" src="https://github.com/user-attachments/assets/b4c923a5-b92c-405d-b116-17fd5e3693ac" />
+
+
+## NOT of 16 bit number ALP
+```
+
+mov Ax,5782H
+not Ax
+mov [4005H],Ax
+hlt
+```
+
+
+## OUTPUT 
+<img width="1427" height="718" alt="630446557-25a8428d-f923-48d9-85e3-68f5d591b568" src="https://github.com/user-attachments/assets/551cbfe0-8405-49c2-bccb-645eb2809eae" />
+
+## XOR of 16 bit number ALP
+```
+
+mov Ax,5782H
+mov Bx,23ABH
+xor Ax,Bx
+mov [4007H],Ax
+hlt
+```
+
+
+## OUTPUT
+
+<img width="1431" height="726" alt="630446932-b0e240fc-c2e0-4403-ab84-e59785a9699e" src="https://github.com/user-attachments/assets/d251bff0-1d06-41f2-bf74-3575da14b420" />
 
 ## Result :
  
-
+The execution of ALP on fundamental arithmetic and logical operations is successfully completed.
 
 
 
