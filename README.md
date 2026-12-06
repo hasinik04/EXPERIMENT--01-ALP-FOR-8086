@@ -150,10 +150,13 @@ hlt
 ## OUTPUT 
 
 <img width="1216" height="626" alt="630445564-7cb3a4cf-5c04-4794-9b39-e742f7fd894d" src="https://github.com/user-attachments/assets/8d9b1335-9af1-4f63-b172-1a74b59a258f" />
+
+
+
 ## OR of 16 bit numbers ALP
- ```
 
 
+```
 mov Ax,5782H
 mov Bx,23ABH
 or Ax,Bx
@@ -165,9 +168,11 @@ hlt
 <img width="1427" height="703" alt="630446202-04e9b7ce-65d2-462e-b6a4-baf0c262adba" src="https://github.com/user-attachments/assets/b4c923a5-b92c-405d-b116-17fd5e3693ac" />
 
 
-## NOT of 16 bit number ALP
-```
 
+## NOT of 16 bit number ALP
+
+
+```
 mov Ax,5782H
 not Ax
 mov [4005H],Ax
@@ -177,6 +182,7 @@ hlt
 
 ## OUTPUT 
 <img width="1427" height="718" alt="630446557-25a8428d-f923-48d9-85e3-68f5d591b568" src="https://github.com/user-attachments/assets/551cbfe0-8405-49c2-bccb-645eb2809eae" />
+
 
 ## XOR of 16 bit number ALP
 ```
